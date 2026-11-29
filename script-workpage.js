@@ -44,7 +44,6 @@ readWorkJSON('assets/work.json')
 
         const introTags = document.getElementById("intro-tags");
         const introTagsMobile = document.getElementById("intro-tags-mobile");
-        let tags = [];
         for (const tag of work.tags) {
             if (tag !== "all" && tag !== "selected") {
                 const tagEl = document.createElement('a');
@@ -287,27 +286,82 @@ readWorkJSON('assets/work.json')
 
         // FOOTER
 
+        // all work (not currently used)
+
         let workIndex = data.indexOf(work);
         const previousWork = data.at(workIndex - 1);
-
-
         if (workIndex + 1 === data.length) { // if last work, loop back
             workIndex = -1;
         }
         const nextWork = data.at(workIndex + 1);
 
+        let worksOfType = data.filter((work) => work.tags.includes(localStorage.getItem('currentType')));
+        let worksOfTypeIndex = worksOfType.indexOf(work);
+
+        // selected type work
+
+        // if current work is not the type of current work category, set selected type to current work's first tag
+
+        if (worksOfTypeIndex === -1) {
+            localStorage.setItem('currentType', work.tags[0]);
+            worksOfType = data.filter((work) => work.tags.includes(localStorage.getItem('currentType')));
+            worksOfTypeIndex = worksOfType.indexOf(work);
+        }
+
+        const previousWorkofType = worksOfType.at(worksOfTypeIndex - 1);
+        if (worksOfTypeIndex + 1 === worksOfType.length) { // if last work, loop back
+            worksOfTypeIndex = -1;
+        }
+        const nextWorkofType = worksOfType.at(worksOfTypeIndex + 1);
+
+        // set up html
+
         const footer = document.getElementById("footer");
         const footerBtns = document.createElement("div");
         footerBtns.id = "footer-btns"
 
-        const leftBtn = document.createElement('a');
-        leftBtn.id = "footer-btn-left";
-        leftBtn.href = previousWork.link;
-        leftBtn.innerText = previousWork.name;
-        const rightBtn = document.createElement('a');
-        rightBtn.id = "footer-btn-right";
-        rightBtn.href = nextWork.link;
-        rightBtn.innerText = nextWork.name;
+        const leftBtnArrow = document.createElement('span');
+        leftBtnArrow.innerText = '<';
+        leftBtnArrow.classList.add('left-btn-arrow');
+
+        const leftBtnHeader = document.createElement('span');
+        if (localStorage.getItem('currentType') === 'all') {
+            leftBtnHeader.innerText = 'Previous work';
+        } else {
+            leftBtnHeader.innerText = `Previous ${localStorage.getItem('currentType')} work`;
+        };
+        leftBtnHeader.classList.add('left-btn-header');
+
+        const leftBtnLink = document.createElement('a');
+        leftBtnLink.href = previousWorkofType.link;
+        leftBtnLink.innerText = previousWorkofType.name;
+        leftBtnLink.classList.add('left-btn-link');
+
+        const leftBtn = document.createElement('div');
+        leftBtn.classList.add("footer-btn-left");
+        leftBtn.append(leftBtnArrow, leftBtnHeader, leftBtnLink);
+
+        const rightBtnArrow = document.createElement('span');
+        rightBtnArrow.innerText = '>';
+        rightBtnArrow.classList.add('right-btn-arrow');
+
+        const rightBtnHeader = document.createElement('span');
+        if (localStorage.getItem('currentType') === 'all') {
+            rightBtnHeader.innerText = 'Next work';
+        } else {
+            rightBtnHeader.innerText = `Next ${localStorage.getItem('currentType')} work`;
+        };
+        rightBtnHeader.classList.add('right-btn-header');
+
+        const rightBtnLink = document.createElement('a');
+        rightBtnLink.href = nextWorkofType.link;
+        rightBtnLink.innerText = nextWorkofType.name;
+        rightBtnLink.classList.add('right-btn-link');
+
+        const rightBtn = document.createElement('div');
+        rightBtn.classList.add("footer-btn-right");
+        rightBtn.append(rightBtnHeader, rightBtnLink, rightBtnArrow);
+
         footerBtns.append(leftBtn, rightBtn);
 
         const footerInfo = document.createElement("div");
@@ -321,18 +375,18 @@ readWorkJSON('assets/work.json')
 
         footer.append(footerBtns, footerInfo);
 
-        leftBtn.addEventListener('mouseenter', () => {
-            leftBtn.classList.add(`${previousWork.tags[0]}-highlight`)
+        leftBtnLink.addEventListener('mouseenter', () => {
+            leftBtnLink.style.textDecoration = 'underline';
         })
-        leftBtn.addEventListener('mouseleave', () => {
-            leftBtn.className = "";
+        leftBtnLink.addEventListener('mouseleave', () => {
+            leftBtnLink.style.textDecoration = 'none';
         })
 
-        rightBtn.addEventListener('mouseenter', () => {
-            rightBtn.classList.add(`${nextWork.tags[0]}-highlight`)
+        rightBtnLink.addEventListener('mouseenter', () => {
+            rightBtnLink.style.textDecoration = 'underline';
         })
-        rightBtn.addEventListener('mouseleave', () => {
-            rightBtn.className = "";
+        rightBtnLink.addEventListener('mouseleave', () => {
+            rightBtnLink.style.textDecoration = 'none';
         })
 
     })

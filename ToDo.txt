@@ -1,29 +1,12 @@
-HOMEPAGE:
-* save choice as local variable
-add blurb to list view
-
-WORKPAGE:
-add fl alligator ripple cover
-update seek video
-add sound button to intro images.. ugh
-videos dont autoplay on mobile
-
-Make mobile hero image the texture?
-
-ABOUTPAGE:
-Add clear about text btn on mobile?
 
 OTHER:
-add mouse
-make resources page
-improve work images
-zoom image and video on click
+zoom image and video on click?
 
 PRIORITY:
 
 LAUNCH???
 
-add mouse?
+make tree view into switch
 add sound toggle for intro videos
 make dots draw below toggle button on mobile
 make resources page

@@ -1,0 +1,44 @@
+[
+    {
+        "link": "https://www.siteofsites.co/",
+        "name": "Site of Sites",
+        "kind": "Website Design",
+        "blurb": "Insane, beautiful, and functional websites. Great for portfolio inspiration."
+    },
+    {
+        "link": "https://www.cosmos.so/",
+        "name": "Cosmos",
+        "kind": "General Design",
+        "blurb": "Like pinterest but sources from the entire internet. Links back to original content usually work."
+    },
+    {
+        "link": "https://www.are.na/",
+        "name": "Are.na",
+        "kind": "General Design",
+        "blurb": "Like pinterest but with more curation and less AI generated content."
+    },
+    {
+        "link": "https://fontsinuse.com/",
+        "name": "Fonts in Use",
+        "kind": "Typography",
+        "blurb": "Archive of fonts through designs they're used in. Great filtering system."
+    },
+    {
+        "link": "https://peoplesgdarchive.org/about",
+        "name": "People's Graphic Design Archive",
+        "kind": "General Design",
+        "blurb": "Crowd sourced graphic design archive focused on inclusivity."
+    },
+    {
+        "link": "https://www.myfonts.com/pages/whatthefont/",
+        "name": "What the Font",
+        "kind": "Typography",
+        "blurb": "Font identification tool."
+    },
+    {
+        "link": "https://assemblage.rocks/explore",
+        "name": "Assemblage",
+        "kind": "General Design",
+        "blurb": "Searches multiple public domain archives at once and links back to original content."
+    }
+]
