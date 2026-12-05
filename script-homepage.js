@@ -836,6 +836,9 @@ readWorkJSON('assets/work.json')
 
             btn.addEventListener('click', (e) => {
                 localStorage.setItem("pastIntro", "true");
+                const btnId = e.target.id;
+                const btnType = btnId.slice(btnId.indexOf('-') + 1, btnId.indexOf('-', btnId.indexOf('-') + 1))
+                localStorage.setItem("currentType", btnType);
 
                 const desktopAbout = document.getElementById('home-about-desktop');
                 const mobileAbout = document.getElementById('home-about-mobile');
