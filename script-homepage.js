@@ -7,6 +7,9 @@ const desktopAbout = document.getElementById('home-about-desktop');
 const toggleViewBtnDesktop = document.getElementById('view-toggle-btn-desktop');
 const toggleViewBtnMobile = document.getElementById('view-toggle-btn-mobile');
 
+// reset application variable
+localStorage.setItem('application', '');
+
 async function readWorkJSON(filePath) {
     try {
         const response = await fetch(filePath)
