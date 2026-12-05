@@ -14,7 +14,12 @@ async function readWorkJSON(filePath) {
     }
 };
 
-readWorkJSON('assets/work.json')
+let workArrLink = 'assets/work.json';
+if (localStorage.getItem("application") !== null) {
+    workArrLink = `/applications/gensler/work-${localStorage.getItem("application")}.json`;
+}
+
+readWorkJSON(workArrLink)
     .then(data => {
 
         // find work
@@ -48,7 +53,9 @@ readWorkJSON('assets/work.json')
             if (tag !== "all" && tag !== "selected") {
                 const tagEl = document.createElement('a');
                 tagEl.classList.add(`${tag}-highlight`);
-                tagEl.href = 'index.html';
+                if (localStorage.getItem("application") === null) { // only make tag clicks work if not part of application
+                    tagEl.href = 'index.html';
+                }
                 tagEl.innerText = tag;
 
                 introTags.appendChild(tagEl.cloneNode(true));
@@ -57,14 +64,16 @@ readWorkJSON('assets/work.json')
             }
         }
 
-        introTags.addEventListener('click', (e) => {
-            localStorage.setItem('pastIntro', 'true');
-            localStorage.setItem('currentType', e.target.innerText);
-        })
-        introTagsMobile.addEventListener('click', (e) => {
-            localStorage.setItem('pastIntro', 'true');
-            localStorage.setItem('currentType', e.target.innerText);
-        })
+        if (localStorage.getItem("application") === null) { // only make tag clicks work if not part of application
+            introTags.addEventListener('click', (e) => {
+                localStorage.setItem('pastIntro', 'true');
+                localStorage.setItem('currentType', e.target.innerText);
+            })
+            introTagsMobile.addEventListener('click', (e) => {
+                localStorage.setItem('pastIntro', 'true');
+                localStorage.setItem('currentType', e.target.innerText);
+            })
+        }
 
         // set up large images
         const galleryImages = document.getElementById("work-gallery");
@@ -301,13 +310,17 @@ readWorkJSON('assets/work.json')
         // selected type work
 
         // if current work is not the type of current work category, set selected type to current work's first tag
+        // but only if not part of application
 
-        if (worksOfTypeIndex === -1) {
-            localStorage.setItem('currentType', work.tags[0]);
-            worksOfType = data.filter((work) => work.tags.includes(localStorage.getItem('currentType')));
-            worksOfTypeIndex = worksOfType.indexOf(work);
+        if (localStorage.getItem("application") === null) {
+            if (worksOfTypeIndex === -1) {
+                localStorage.setItem('currentType', work.tags[0]);
+                worksOfType = data.filter((work) => work.tags.includes(localStorage.getItem('currentType')));
+                worksOfTypeIndex = worksOfType.indexOf(work);
+            }
         }
 
+        // if previous work goes negative, loop back
         const previousWorkofType = worksOfType.at(worksOfTypeIndex - 1);
         if (worksOfTypeIndex + 1 === worksOfType.length) { // if last work, loop back
             worksOfTypeIndex = -1;
@@ -325,7 +338,7 @@ readWorkJSON('assets/work.json')
         leftBtnArrow.classList.add('left-btn-arrow');
 
         const leftBtnHeader = document.createElement('span');
-        if (localStorage.getItem('currentType') === 'all') {
+        if (localStorage.getItem('currentType') === 'all' || localStorage.getItem("application") !== null) {
             leftBtnHeader.innerText = 'Previous work';
         } else {
             leftBtnHeader.innerText = `Previous ${localStorage.getItem('currentType')} work`;
@@ -346,7 +359,7 @@ readWorkJSON('assets/work.json')
         rightBtnArrow.classList.add('right-btn-arrow');
 
         const rightBtnHeader = document.createElement('span');
-        if (localStorage.getItem('currentType') === 'all') {
+        if (localStorage.getItem('currentType') === 'all' || localStorage.getItem("application") !== null) {
             rightBtnHeader.innerText = 'Next work';
         } else {
             rightBtnHeader.innerText = `Next ${localStorage.getItem('currentType')} work`;

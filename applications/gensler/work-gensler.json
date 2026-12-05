@@ -1,0 +1,172 @@
+[
+    {
+        "id": "nyc-free",
+        "link": "/nyc-free.html",
+        "name": "NYC Free Museums",
+        "kind": "Interactive Data Visualization and Website",
+        "tags": [
+            "dataviz",
+            "uiux",
+            "all",
+            "selected"
+        ],
+        "img-link": "assets/thumbnails/thumbnail-freeMuseums.webp",
+        "img-arr-sm": [
+            "assets/work-images/nyc-free/nyc-free-2.webp",
+            "assets/work-images/nyc-free/nyc-free-3.webp",
+            "assets/work-images/nyc-free/nyc-free-4.webp"
+        ],
+        "img-arr-lg": [
+            "assets/work-images/nyc-free/nyc-free-5.mp4"
+        ],
+        "desc-arr": [
+            "NYC Free Museums is an interactive web map showing free museums around New York City to bring informal education to every kind of New Yorker. You can view it externally <a href='https://freemuseumsnyc.com/' target='_blank'>here</a>.",
+            "The map integrates bright, contrasting colors and a faux monospaced typeface to keep a light, curious tone with an edge of authority. The museum features are set against a desaturated map, placing museums at the top of the  hierarchy while still providing enough information to get around. Animations are used sparingly to give the interaction a playful quality and leave a lasting impression on the user so that they remember the resource.",
+            "The map contains over 150 museums, each with different types, hours, and free programs. To reduce mental load on the user, I developed a robust three-category filter system paired with iconography designed to match the user’s preconceived notions: type colors match common colors associated with museum topics, and days are formatted like a weekly calendar. Advanced filters are concealed in the menu as to not overwhelm the user on load.",
+            "To keep the map accessible, colors have high contrast and feature labels include letters. The map is dynamically coded, designed to resize when the user increases their font size."
+        ],
+        "blurb": "NYC Free Museums is an interactive web map showing free museums around New York City to bring informal education to every kind of New Yorker."
+    },
+    {
+        "id": "emic",
+        "link": "/emic.html",
+        "name": "Emic Magazine",
+        "kind": "Creative Direction",
+        "tags": [
+            "publication",
+            "all",
+            "selected"
+        ],
+        "img-link": "assets/thumbnails/thumbnail-emic.webp",
+        "img-arr-sm": [
+            "assets/work-images/emic/emic-3.webp",
+            "assets/work-images/emic/emic-6.webp",
+            "assets/work-images/emic/emic-7.webp",
+            "assets/work-images/emic/emic-11.webp"
+        ],
+        "img-arr-lg": [
+            "assets/work-images/emic/emic-4.webp",
+            "assets/work-images/emic/emic-8.webp",
+            "assets/work-images/emic/emic-2.webp",
+            "assets/work-images/emic/emic-10.webp",
+            "assets/work-images/emic/emic-9.webp"
+        ],
+        "desc-arr": [
+            "<a href='https://journals.flvc.org/emic' target='_blank'>Emic Anthropology Magazine</a> is an online and print Arts & Letters magazine showcasing student art and writing submissions as well as editorial pieces, research, and interviews centered around an anthropological topic. For three years, I led the magazine’s creative direction, including launching a rebrand and increasing brand awareness.",
+            "A central issue Emic faced was a lack of brand recognition. Audiences didn't understand what made us different as a magazine, and were therefore hesitant to engage with our content. We solved this issue through executing branding focused on our tagline: 'What does it mean to be human?'",
+            "Our new color palette remained simple, with an off-white and three shades of green. We added Nitti to our typefaces, which provided an academic, objective contrast to our stylized Beasty typeface. Finally, I created the repeating hand motif to complement our brand as a background or pattern. These hands reference the shared humanity of our viewers and contributors, whom we strive to connect to each other and the field of Anthropology.",
+            "To further increase brand awareness, we increased our social media presence, sharing issue-branded posts to keep our viewers in the loop with socials and magazine launches. Our increased presence, combined with our rebrand, had an incredible impact: we gained 200 instagram followers and tripled our launch party turnout for the launch of Stasis."
+        ],
+        "blurb": "Emic Anthropology Magazine is an online and print Arts & Letters magazine showcasing student art and writing submissions as well as editorial pieces, research, and interviews centered around an anthropological topic."
+    },
+    {
+        "id": "record-revived",
+        "link": "/record-revived.html",
+        "name": "The Record Revived",
+        "kind": "Exhibition Design",
+        "tags": [
+            "exhibition",
+            "all",
+            "selected"
+        ],
+        "img-link": "assets/thumbnails/thumbnail-recordRevived.webp",
+        "img-arr-sm": [
+            "assets/work-images/record-revived/record-2.webp",
+            "assets/work-images/record-revived/record-7.webp",
+            "assets/work-images/record-revived/record-1.webp"
+        ],
+        "img-arr-lg": [
+            "assets/work-images/record-revived/record-4.webp",
+            "assets/work-images/record-revived/record-5.webp",
+            "assets/work-images/record-revived/record-3.webp",
+            "assets/work-images/record-revived/record-10.webp",
+            "assets/work-images/record-revived/record-9.webp"
+        ],
+        "desc-arr": [
+            "The Record Revived is a museum exhibition set 300 years in the future, imagining that humanity rediscovers the <a href='https://science.nasa.gov/mission/voyager/voyager-golden-record-overview/' target='_blank'>Voyager Golden Record</a>. View the full explainer booklet <a href='https://drive.google.com/file/d/1jK0MuguZ8UglWcuHu73StXLrY0jgqlpe/view?usp=sharing' target='_blank'>here</a>.",
+            "I designed the exhibition's form and branding around the Gestalt principle of closure. From an anthropological perspective, closure is not just a design principle — it's human nature to fill in the blanks of our own histories. As guests experience the sounds and sights of the 20th century, each aspect of The Record Revived encourages them to imagine how their present day connects to this distant past."
+        ],
+        "blurb": "The Record Revived is a museum exhibition set 300 years in the future, imagining that humanity rediscovers the Voyager Golden Record."
+    },
+    {
+        "id": "climate-week",
+        "link": "/climate-week.html",
+        "name": "Climate Week 2025",
+        "kind": "Event Collateral & Wayfinding",
+        "tags": [
+            "exhibition",
+            "all",
+            "selected"
+        ],
+        "img-link": "assets/thumbnails/thumbnail-climateWeek.webp",
+        "img-arr-sm": [
+            "assets/work-images/climate-week/climate-1.webp",
+            "assets/work-images/climate-week/climate-2.webp"
+        ],
+        "img-arr-lg": [
+            "assets/work-images/climate-week/climate-4.mp4",
+            "assets/work-images/climate-week/climate-3.mp4"
+        ],
+        "desc-arr": [
+            "Wayfinding and Event Collateral for the United Nations’ 2025 Climate week integrated visitors with the event venue through textural motion design.",
+            "In my time at the Environmental Defense Fund, I designed signage for the venue welcoming attendees and directing them to various events, to be shown at the event entrance and four standing digital signs interspersed throughout. The wayfinding uses a breathable grid to organize information while incorporating scenic views of planet earth, reminding policymakers what they're working to protect.",
+            "I also created branded name tags and tent cards focusing on clear hierarchy, making use of EDF's custom iconography to give a sense of the organization's domains of policy."
+        ],
+        "blurb": "Wayfinding and Event Collateral for the United Nations’ 2025 Climate week integrated visitors with the event venue through textural motion design."
+    },
+    {
+        "id": "lnt",
+        "link": "/lnt.html",
+        "name": "Lives Never Touched",
+        "kind": "Exhibition Design",
+        "tags": [
+            "exhibition",
+            "all",
+            "selected"
+        ],
+        "img-link": "assets/thumbnails/thumbnail-livesNeverTouched.webp",
+        "img-arr-sm": [
+            "assets/work-images/lnt/lnt-6.webp",
+            "assets/work-images/lnt/lnt-4.webp",
+            "assets/work-images/lnt/lnt-1.webp"
+        ],
+        "img-arr-lg": [
+            "assets/work-images/lnt/lnt-2.mp4"
+        ],
+        "desc-arr": [
+            "Lives Never Touched is an exhibition based around sentimental objects from strangers.",
+            "The exhibition explores the unknown lives of strangers through their forgotten objects paired with motion design and audio. The objects represent stories never fully finished, inviting the viewer to contemplate what can never be known about the lives of those they pass every day.",
+            "Objects are coupled with instrumental music produced commissioned for the project. This music emotionally represents the lives the objects came from in a universal language, speaking for the items' owners in their absence. The full song can only be heard when all objects are interacted with, mirroring how the more one reaches out to new connections, the more full their life will become.",
+            "The collective audio waveform is projected onto the floor in the middle of the room, providing a visual indicator of how full the audio is. The wave begins small and nondescript when only one object is interacted with, but as more are seen, it morphs into a clear waveform, revealing itself to the viewer. Each side of the room also has a waveform for its objects, enhancing the immersive experience.",
+            "The video explains more about how the exhibition is executed."
+        ],
+        "blurb": "Lives Never Touched is an exhibition based around sentimental objects from strangers."
+    },
+    {
+        "id": "wont-judge",
+        "link": "/wont-judge.html",
+        "name": "Won't Judge, Will Listen",
+        "kind": "Social Ads",
+        "tags": [
+            "publication",
+            "all",
+            "selected"
+        ],
+        "img-link": "assets/thumbnails/thumbnail-wontJudge.webp",
+        "img-arr-sm": [
+            "assets/work-images/wont-judge/nami-1.webp"
+        ],
+        "img-arr-lg": [
+            "assets/work-images/wont-judge/nami-2.mp4",
+            "assets/work-images/wont-judge/nami-3.mp4",
+            "assets/work-images/wont-judge/nami-4.mp4",
+            "assets/work-images/wont-judge/nami-5.mp4"
+        ],
+        "desc-arr": [
+            "Motion graphics for the NAMI 988 Helpine’s Won’t Judge, Will Listen campaign showed younger audiences that the Helpline was available for purposes beyond severe mental health crises, as well as continued to destigmatize reaching out for mental health advice.",
+            "Graphics kept an upbeat, playful palette and sountrack. Motions were smooth, punctuated with quick bursts of action to keep viewers engaged. Familiar iconography, such as social media posts and text bubbles, was used to play into the conversational theme.",
+            "I created advertisements in English and Spanish for Instagram and Youtube."
+        ],
+        "blurb": "Motion graphics for the NAMI 988 Helpine’s Won’t Judge, Will Listen campaign showed younger audiences that the Helpline was available for purposes beyond severe mental health crises."
+    }
+]

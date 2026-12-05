@@ -1,10 +1,16 @@
 // set up
 const navBarLogoContainer = document.createElement('a');
-navBarLogoContainer.href = 'index.html';
+if (localStorage.getItem("application") !== null) {
+    navBarLogoContainer.href = `/applications/${localStorage.getItem("application")}/index.html`;
+} else {
+    navBarLogoContainer.href = 'index.html';
+}
 navBarLogoContainer.id = 'nav-bar-logo-container'
 const navrBarLogo = document.createElement('img');
 navrBarLogo.id = 'nav-bar-logo';
-navrBarLogo.src = 'assets/logo.webp';
+if (localStorage.getItem("application") !== null) {
+    navrBarLogo.src = '../../assets/logo.webp';
+} else { navrBarLogo.src = 'assets/logo.webp'; }
 navBarLogoContainer.alt = 'Del Cro Logo';
 navBarLogoContainer.appendChild(navrBarLogo);
 
@@ -13,13 +19,17 @@ navLinks.classList.add('nav-links');
 
 const workLink = document.createElement('a');
 workLink.innerText = 'Work';
-workLink.href = 'index.html';
+if (localStorage.getItem("application") !== null) {
+    workLink.href = `/applications/${localStorage.getItem("application")}/index.html`;
+} else {
+    workLink.href = 'index.html';
+}
 const aboutLink = document.createElement('a');
 aboutLink.innerText = 'About';
-aboutLink.href = 'about.html';
+aboutLink.href = '/about.html';
 const resourcesLink = document.createElement('a');
 resourcesLink.innerText = 'Resources'
-resourcesLink.href = 'resources.html';
+resourcesLink.href = '/resources.html';
 
 navLinks.append(workLink, aboutLink, resourcesLink);
 

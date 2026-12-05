@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Del Cro Portfolio</title>
+    <meta name="description"
+        content="Del Cro Halter is an information and graphic designer based in Brooklyn, New York. Their practice sits at the intersection of natural systems and human curiosity, bridging the gap between the spaces we inhabit and the information interwoven between them.">
+    <link rel="canonical" href="https://delcro.co/">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Geist+Mono:ital,wght@0,100..900;1,100..900&family=Geist:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://use.typekit.net/axc7dql.css">
+    <link rel="stylesheet" href="/style.css">
+    <link rel="stylesheet" href="style-homepage-gensler.css">
+    <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+
+    <link rel="preload" href="/assets/textures/tx-climate-week.png" as="image">
+    <link rel="preload" href="/assets/textures/tx-emic.png" as="image">
+    <link rel="preload" href="/assets/textures/tx-lnt.png" as="image">
+    <link rel="preload" href="/assets/textures/tx-nyc-free.png" as="image">
+    <link rel="preload" href="/assets/textures/tx-record-revived.png" as="image">
+    <link rel="preload" href="/assets/textures/tx-wont-judge.png" as="image">
+
+</head>
+
+<body>
+    <div id="tree-links-container"></div>
+    <canvas id="treeCanvas">
+        Your browser does not support the HTML canvas tag.
+    </canvas>
+    <canvas id="treeCanvasWhite"></canvas>
+    <div id="intro-animation-container">
+        <div id="intro-label">Welcome, Gensler</div>
+        <div id="intro-animation">
+            <div class="intro-btn" id="intro-selected-btn"></div>
+            <div class="intro-btn" id="intro-dataviz-btn"></div>
+            <div class="intro-btn" id="intro-exhibition-btn"></div>
+            <div class="intro-btn" id="intro-uiux-btn"></div>
+            <div class="intro-btn" id="intro-publication-btn"></div>
+        </div>
+    </div>
+    <div id="texture-container"></div>
+    <div id="home-about-mobile">
+        <h1>Del Cro is an information designer exploring the intersection of natural systems and human
+            curiosity.
+        </h1>
+    </div>
+    <div class="homescreen-main">
+        <div id="home-about-desktop-container">
+            <div id="home-about-desktop">
+                <p>Del Cro is an information designer exploring the intersection of natural systems and human
+                    curiosity.</p>
+                <div id="view-toggle-btn-desktop">
+                    <svg id="Layer_1" xmlns="http://www.w3.org/2000/svg" viewBox="-4.21 -0.53 40 20">
+                        <path
+                            d="M15.79,1c6.87,0,12.81,6.45,14.5,8.47-1.69,2.02-7.63,8.47-14.5,8.47S2.98,11.49,1.28,9.47C2.98,7.45,8.92,1,15.79,1h0ZM15.79,0C7.07,0,0,9.47,0,9.47c0,0,7.07,9.47,15.79,9.47s15.79-9.47,15.79-9.47c0,0-7.07-9.47-15.79-9.47h0Z" />
+                        <path
+                            d="M15.79,6.09c1.86,0,3.38,1.52,3.38,3.38s-1.52,3.38-3.38,3.38-3.38-1.52-3.38-3.38,1.52-3.38,3.38-3.38h0ZM15.79,5.09c-2.42,0-4.38,1.96-4.38,4.38s1.96,4.38,4.38,4.38,4.38-1.96,4.38-4.38-1.96-4.38-4.38-4.38h0Z" />
+                    </svg><span> Tree View</span>
+                </div>
+
+            </div>
+        </div>
+
+        <div id="list-section">
+            <div id="list-menu-container">
+            </div>
+            <div id="list-container"></div>
+        </div>
+        <div id="tree-form-container">
+            <form>
+            </form>
+        </div>
+
+        <div id="view-toggle-btn-mobile">
+            <svg id="Layer_1" xmlns="http://www.w3.org/2000/svg" viewBox="-4.21 -0.53 40 20">
+                <path
+                    d="M15.79,1c6.87,0,12.81,6.45,14.5,8.47-1.69,2.02-7.63,8.47-14.5,8.47S2.98,11.49,1.28,9.47C2.98,7.45,8.92,1,15.79,1h0ZM15.79,0C7.07,0,0,9.47,0,9.47c0,0,7.07,9.47,15.79,9.47s15.79-9.47,15.79-9.47c0,0-7.07-9.47-15.79-9.47h0Z" />
+                <path
+                    d="M15.79,6.09c1.86,0,3.38,1.52,3.38,3.38s-1.52,3.38-3.38,3.38-3.38-1.52-3.38-3.38,1.52-3.38,3.38-3.38h0ZM15.79,5.09c-2.42,0-4.38,1.96-4.38,4.38s1.96,4.38,4.38,4.38,4.38-1.96,4.38-4.38-1.96-4.38-4.38-4.38h0Z" />
+            </svg><span> Tree View</span>
+        </div>
+    </div>
+
+    <script src="/script.js"></script>
+    <script src="script-homepage-gensler.js"></script>
+    <script src="/script-navbar.js"></script>
+
+</body>
+
+</html>
