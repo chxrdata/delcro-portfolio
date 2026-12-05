@@ -1,6 +1,11 @@
 // set up
+let inApplication = false
+if (localStorage.getItem("application") !== null && localStorage.getItem("application") !== '') {
+    inApplication = true;
+}
+
 const navBarLogoContainer = document.createElement('a');
-if (localStorage.getItem("application") !== null) {
+if (inApplication) {
     navBarLogoContainer.href = `/applications/${localStorage.getItem("application")}/index.html`;
 } else {
     navBarLogoContainer.href = 'index.html';
@@ -8,7 +13,7 @@ if (localStorage.getItem("application") !== null) {
 navBarLogoContainer.id = 'nav-bar-logo-container'
 const navrBarLogo = document.createElement('img');
 navrBarLogo.id = 'nav-bar-logo';
-if (localStorage.getItem("application") !== null) {
+if (inApplication) {
     navrBarLogo.src = '../../assets/logo.webp';
 } else { navrBarLogo.src = 'assets/logo.webp'; }
 navBarLogoContainer.alt = 'Del Cro Logo';
@@ -19,7 +24,7 @@ navLinks.classList.add('nav-links');
 
 const workLink = document.createElement('a');
 workLink.innerText = 'Work';
-if (localStorage.getItem("application") !== null) {
+if (inApplication) {
     workLink.href = `/applications/${localStorage.getItem("application")}/index.html`;
 } else {
     workLink.href = 'index.html';
