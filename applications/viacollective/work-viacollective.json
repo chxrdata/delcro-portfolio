@@ -1,0 +1,85 @@
+[
+    {
+        "id": "record-revived",
+        "link": "/record-revived.html",
+        "name": "The Record Revived",
+        "kind": "Exhibition Design",
+        "tags": [
+            "exhibition",
+            "all",
+            "selected"
+        ],
+        "img-link": "assets/thumbnails/thumbnail-recordRevived.webp",
+        "img-arr-sm": [
+            "assets/work-images/record-revived/record-2.webp",
+            "assets/work-images/record-revived/record-7.webp",
+            "assets/work-images/record-revived/record-1.webp"
+        ],
+        "img-arr-lg": [
+            "assets/work-images/record-revived/record-4.webp",
+            "assets/work-images/record-revived/record-5.webp",
+            "assets/work-images/record-revived/record-3.webp",
+            "assets/work-images/record-revived/record-10.webp",
+            "assets/work-images/record-revived/record-9.webp"
+        ],
+        "desc-arr": [
+            "The Record Revived is a museum exhibition set 300 years in the future, imagining that humanity rediscovers the <a href='https://science.nasa.gov/mission/voyager/voyager-golden-record-overview/' target='_blank'>Voyager Golden Record</a>. View the full explainer booklet <a href='https://drive.google.com/file/d/1jK0MuguZ8UglWcuHu73StXLrY0jgqlpe/view?usp=sharing' target='_blank'>here</a>.",
+            "I designed the exhibition's form and branding around the Gestalt principle of closure. From an anthropological perspective, closure is not just a design principle — it's human nature to fill in the blanks of our own histories. As guests experience the sounds and sights of the 20th century, each aspect of The Record Revived encourages them to imagine how their present day connects to this distant past."
+        ],
+        "blurb": "The Record Revived is a museum exhibition set 300 years in the future, imagining that humanity rediscovers the Voyager Golden Record."
+    },
+    {
+        "id": "climate-week",
+        "link": "/climate-week.html",
+        "name": "Climate Week 2025",
+        "kind": "Event Collateral & Wayfinding",
+        "tags": [
+            "exhibition",
+            "all",
+            "selected"
+        ],
+        "img-link": "assets/thumbnails/thumbnail-climateWeek.webp",
+        "img-arr-sm": [
+            "assets/work-images/climate-week/climate-1.webp",
+            "assets/work-images/climate-week/climate-2.webp"
+        ],
+        "img-arr-lg": [
+            "assets/work-images/climate-week/climate-4.mp4",
+            "assets/work-images/climate-week/climate-3.mp4"
+        ],
+        "desc-arr": [
+            "Wayfinding and Event Collateral for the United Nations’ 2025 Climate week integrated visitors with the event venue through textural motion design.",
+            "In my time at the Environmental Defense Fund, I designed signage for the venue welcoming attendees and directing them to various events, to be shown at the event entrance and four standing digital signs interspersed throughout. The wayfinding uses a breathable grid to organize information while incorporating scenic views of planet earth, reminding policymakers what they're working to protect.",
+            "I also created branded name tags and tent cards focusing on clear hierarchy, making use of EDF's custom iconography to give a sense of the organization's domains of policy."
+        ],
+        "blurb": "Wayfinding and Event Collateral for the United Nations’ 2025 Climate week integrated visitors with the event venue through textural motion design."
+    },
+    {
+        "id": "lnt",
+        "link": "/lnt.html",
+        "name": "Lives Never Touched",
+        "kind": "Exhibition Design",
+        "tags": [
+            "exhibition",
+            "all",
+            "selected"
+        ],
+        "img-link": "assets/thumbnails/thumbnail-livesNeverTouched.webp",
+        "img-arr-sm": [
+            "assets/work-images/lnt/lnt-6.webp",
+            "assets/work-images/lnt/lnt-4.webp",
+            "assets/work-images/lnt/lnt-1.webp"
+        ],
+        "img-arr-lg": [
+            "assets/work-images/lnt/lnt-2.mp4"
+        ],
+        "desc-arr": [
+            "Lives Never Touched is an exhibition based around sentimental objects from strangers.",
+            "The exhibition explores the unknown lives of strangers through their forgotten objects paired with motion design and audio. The objects represent stories never fully finished, inviting the viewer to contemplate what can never be known about the lives of those they pass every day.",
+            "Objects are coupled with instrumental music produced commissioned for the project. This music emotionally represents the lives the objects came from in a universal language, speaking for the items' owners in their absence. The full song can only be heard when all objects are interacted with, mirroring how the more one reaches out to new connections, the more full their life will become.",
+            "The collective audio waveform is projected onto the floor in the middle of the room, providing a visual indicator of how full the audio is. The wave begins small and nondescript when only one object is interacted with, but as more are seen, it morphs into a clear waveform, revealing itself to the viewer. Each side of the room also has a waveform for its objects, enhancing the immersive experience.",
+            "The video explains more about how the exhibition is executed."
+        ],
+        "blurb": "Lives Never Touched is an exhibition based around sentimental objects from strangers."
+    }
+]

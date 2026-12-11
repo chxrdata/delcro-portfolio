@@ -16,9 +16,8 @@ async function readWorkJSON(filePath) {
 
 let workArrLink = '/assets/work.json';
 
-console.log(localStorage.getItem("application"));
 if (localStorage.getItem("application") !== null && localStorage.getItem("application") !== '') {
-    workArrLink = `/applications/gensler/work-${localStorage.getItem("application")}.json`;
+    workArrLink = `/applications/${localStorage.getItem("application")}/work-${localStorage.getItem("application")}.json`;
 }
 
 readWorkJSON(workArrLink)
