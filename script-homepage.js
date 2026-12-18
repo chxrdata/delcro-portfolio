@@ -8,7 +8,11 @@ const toggleViewBtnDesktop = document.getElementById('view-toggle-btn-desktop');
 const toggleViewBtnMobile = document.getElementById('view-toggle-btn-mobile');
 
 // reset application variable
-localStorage.removeItem('application');
+if (inApplication) {
+    localStorage.removeItem('application');
+
+    document.querySelector('.exit-btn')?.remove();
+}
 
 async function readWorkJSON(filePath) {
     try {

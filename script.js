@@ -11,3 +11,35 @@ if (window.matchMedia("(any-hover:none)").matches) {
 if (!(localStorage.getItem("viewPreference"))) {
     localStorage.setItem("viewPreference", "tree");
 };
+
+let inApplication = false
+if (localStorage.getItem("application") !== null && localStorage.getItem("application") !== '') {
+    inApplication = true;
+}
+
+// custom application popup
+
+if (inApplication) {
+
+    let applicationName
+
+    switch (localStorage.getItem("application")) {
+        case "acrylicize":
+            applicationName = 'Acrylicize';
+            break;
+        case "gensler":
+            applicationName = 'Gensler';
+            break;
+        case "viacollective":
+            applicationName = 'Via Collective';
+            break;
+    }
+
+    let exitBtn = document.createElement('a');
+    exitBtn.classList.add('exit-btn');
+    exitBtn.innerText = `You are viewing the portfolio for ${applicationName}. View the full portfolio here.`
+    exitBtn.href = "/index.html"
+    
+    body.appendChild(exitBtn);
+
+}
