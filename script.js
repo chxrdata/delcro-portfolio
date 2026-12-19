@@ -33,13 +33,16 @@ if (inApplication) {
         case "viacollective":
             applicationName = 'Via Collective';
             break;
+        case "cgpartners":
+            applicationName = 'C&G Partners';
+            break;
     }
 
     let exitBtn = document.createElement('a');
     exitBtn.classList.add('exit-btn');
     exitBtn.innerText = `You are viewing the portfolio for ${applicationName}. View the full portfolio here.`
     exitBtn.href = "/index.html"
-    
+
     body.appendChild(exitBtn);
 
 }
